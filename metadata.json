@@ -1,0 +1,6 @@
+{
+  "name": "AeroPay",
+  "description": "A premium digital contactless card wallet with NFC Tap-and-Pay simulation, offline Room storage, and dynamic analytical charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
